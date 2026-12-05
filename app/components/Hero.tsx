@@ -15,7 +15,6 @@ export default function Hero() {
                 className={`object-cover transition-all duration-700 
                 ${lightOn ? "brightness-100" : "brightness-50"}`}
                 >
-
             </Image>
 
             <div className="absolute inset-0 ">
@@ -32,8 +31,6 @@ export default function Hero() {
                         </button>
                     </div>
                 </div>
-
-
 
             </div>
         </section>
